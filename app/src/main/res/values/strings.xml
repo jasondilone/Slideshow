@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Slideshow</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="team1">1. Florida Gators</string>
+    <string name="team2">2. St.John\'s Red Storm</string>
+    <string name="team3">3. Texas Tech Red Raiders</string>
+    <string name="team4">4. Maryland Terrapins</string>
+    <string name="team5">5. Memphis Tigers</string>
+    <string name="team6">6. Missouri Tigers</string>
+</resources>
